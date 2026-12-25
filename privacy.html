@@ -15,8 +15,8 @@
 </head>
 <body>
 <h1>プライバシーポリシー / Privacy Policy</h1>
-<p>FUTA AI STUDIO（以下「本ツール」）は、YouTube チャンネル TRYVERSE の運営者が、自分のチャンネルのためだけに使うツールです。</p>
-<p class="en">FUTA AI STUDIO ("the Tool") is used only by the operator of the YouTube channel TRYVERSE for the operator's own channel.</p>
+<p>FUTA AI STUDIO（以下「本ツール」）は、YouTube チャンネル TRYVERSE の運営者だけが、自分のPCで、自分のチャンネルの運営と調べもののために使うツールです。ほかの人には提供していません。</p>
+<p class="en">FUTA AI STUDIO ("the Tool") is used only by the operator of the YouTube channel TRYVERSE, on the operator's own computer, to run the operator's own channels and for the operator's personal research. It is not offered to anyone else.</p>
 
 <h2>1. 使う Google のデータ / Google user data accessed</h2>
 <p>本ツールは、YouTube Data API の <code>youtube.upload</code> の権限だけを使い、運営者自身のチャンネルに動画を投稿します。
@@ -29,10 +29,31 @@ It does not access any other user's Google data.</p>
 <p class="en">Authorization tokens are stored only on the operator's computer and are used only to upload videos.
 They are never sent to, shared with, or sold to third parties.</p>
 
-<h2>3. 公開チャンネルの統計 / Public statistics</h2>
+<h2>3. 公開の情報 / Public information</h2>
 <p>運営者の動画の再生回数など、公開されている統計を API キーで取得し、運営者のPCで企画の改善に使うことがあります。</p>
+<p><strong>運営者自身のチャンネル</strong>（TRYVERSE と、運営者のほかのチャンネル）について取得するのは、次の公開の情報です：チャンネルの登録者数・総再生回数・動画の本数と、チャンネルに公開している動画の一覧（動画ID・題名・公開日）、各動画の再生回数・高評価数・コメント数。</p>
 <p class="en">The Tool may read public statistics of the operator's videos (such as view counts) with an API key,
 and uses them on the operator's computer to improve future videos.</p>
+<p class="en">For the operator's own channels (TRYVERSE and the operator's other channel), it reads this public information: each channel's subscriber, view and video counts;
+the list of videos published on the channel (video ID, title and publish date); and each video's view, like and comment counts.</p>
+<p>また、運営者が視聴者のコメントに返信するため、運営者自身のチャンネルの動画に付いた公開のコメント（コメントID・動画ID・投稿者の表示名・本文・投稿日時・返信済みかどうか）を API キーで取得し、運営者のPCで返信の下書きを作ることがあります。返信は運営者が YouTube の画面から手で行い、本ツールはコメントを投稿しません。コメントの本文や投稿者の名前を外部に送ったり、第三者と共有したり、売ったりしません。</p>
+<p class="en">To help the operator reply to viewers, the Tool may also read public comments on the operator's own videos
+(comment ID, video ID, the author's display name, the text, the time posted and whether the channel has replied) with an API key,
+and prepare draft replies on the operator's computer. Replies are posted manually by the operator on YouTube; the Tool does not post comments.
+Comment text and author names are never sent to, shared with, or sold to third parties.</p>
+<p><strong>ほかの人のチャンネル</strong>についても、次の2つの目的で、公開の情報を API キーで取得することがあります。非公開の情報、ほかの人のチャンネルに付いたコメント、動画のファイルや字幕は取得しません。</p>
+<ul>
+<li>動画の企画の参考：公開の動画の動画ID・題名・公開日・長さ・言語・再生回数・高評価数・コメント数と、そのチャンネルのID・名前・国・登録者数・総再生回数・動画の本数。</li>
+<li>運営者の投資の学習：株式の銘柄に触れている公開の動画を検索し、動画のURL・題名・公開日時・チャンネル名と、題名・説明欄のうち銘柄に触れている部分の短い抜き出しを記録します。本ツールが、出典の有無や宣伝の言葉などから情報源の確かさの目安を付けます。これは本ツール独自の目安で、YouTube の評価ではありません。</li>
+</ul>
+<p>これらは運営者のPCの画面で運営者だけが見ます。公開したり、売ったりしません。</p>
+<p class="en">The Tool may also read public information about <strong>other people's channels</strong> with an API key, for the two purposes below.
+It does not read private information, comments on other people's channels, video files or captions.</p>
+<ul class="en">
+<li>Planning videos: the video ID, title, publish date, length, language and view, like and comment counts of public videos, and the ID, name, country and subscriber, view and video counts of their channels.</li>
+<li>The operator's personal study of investing: the Tool searches for public videos that mention listed companies, and records the video URL, title, publish time, channel name and a short excerpt of the title or description where the company is mentioned. The Tool adds its own rough indication of how reliable the source is, based on things such as cited sources and promotional wording. This is the Tool's own indication, not a rating by YouTube.</li>
+</ul>
+<p class="en">Only the operator sees this information, on the operator's computer. It is not published or sold.</p>
 
 <h2>4. 許可の取り消し / Revoking access</h2>
 <p>許可は、Google アカウントの「サードパーティ製のアプリとサービス」（<a href="https://myaccount.google.com/connections">https://myaccount.google.com/connections</a>）からいつでも取り消せます。</p>
@@ -45,13 +66,19 @@ and uses them on the operator's computer to improve future videos.</p>
 <ul>
 <li>許可を取り消したとき、または本ツールの使用をやめたときは、運営者のPCに保存した認証の情報（トークン）を削除します。</li>
 <li>公開の統計（再生回数・高評価数・コメント数）は毎日取り直し、30日より古い記録は毎日自動で削除します。</li>
-<li>本ツールは、それ以外の YouTube のデータ（他の人の動画やコメントなど）を保存しません。</li>
+<li>チャンネルの統計（登録者数・総再生回数・動画の本数）と動画の一覧（動画ID・題名・公開日）も毎日取り直し、30日より古い記録や、30日取り直していない動画の情報は毎日自動で削除します。</li>
+<li>運営者の動画に付いた公開のコメントは毎日取り直し、30日より古い記録は毎日自動で削除します。</li>
+<li>ほかの人のチャンネルと動画の公開の情報（題名・チャンネル名・説明欄の抜き出し・統計など）は、記録から30日を過ぎたものを毎日の処理で自動で削除します。企画の参考にする動画の一覧として、動画IDとチャンネルIDだけは30日を過ぎても残します。</li>
+<li>本ツールは、このページに書いたもの以外の YouTube のデータ（他の人のチャンネルに付いたコメントなど）を保存しません。</li>
 <li>データの削除のご依頼は、下のお問い合わせ先から受け付けます。</li>
 </ul>
 <ul class="en">
 <li>When access is revoked, or when the Tool is no longer used, the authorization token stored on the operator's computer is deleted.</li>
 <li>Public statistics (view, like and comment counts) are refreshed every day; records older than 30 days are deleted automatically every day.</li>
-<li>The Tool does not store any other YouTube data (such as other users' videos or comments).</li>
+<li>Channel statistics (subscriber, view and video counts) and the video list (video ID, title and publish date) are also refreshed every day; records older than 30 days, and information about videos not refreshed for 30 days, are deleted automatically every day.</li>
+<li>Public comments on the operator's videos are refreshed every day; records older than 30 days are deleted automatically every day.</li>
+<li>Public information about other people's channels and videos (titles, channel names, description excerpts, statistics and so on) is deleted automatically by the daily process once it is more than 30 days old. Only video IDs and channel IDs are kept longer, as the list of videos used for planning.</li>
+<li>The Tool does not store any YouTube data other than what is described on this page (for example, it does not store comments on other users' channels).</li>
 <li>Requests for data deletion can be sent through the contact below.</li>
 </ul>
 
@@ -66,7 +93,7 @@ and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
 <p>TRYVERSE の YouTube チャンネル（<a href="https://www.youtube.com/channel/UCwFYT6s7kyyGv1Zlm25BZGA">リンク</a>）からご連絡ください。</p>
 <p class="en">Please contact us through the TRYVERSE YouTube channel.</p>
 
-<p>制定日 / Effective date: 2026-12-22</p>
+<p>制定日 / Effective date: 2026-12-22　改定日 / Last updated: 2026-12-25</p>
 <p><a href="index.html">TRYVERSE トップへ / Back to top</a></p>
 </body>
 </html>
